@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evangelos Poulakis, About me</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Evangelos Poulakis</h1>
+        <nav>
+                    <a href="index.html">Home</a>
+            <a href="about.html">About Me</a>
+            <a href="hobbies.html">My Hobbies</a>
+            <a href="contact.html" class="current" aria-current="page">Contact Me</a>
+            <a href="fitness.html" class="item">Fitness</a>
+        <a href="travel.html" class="item">Fitness</a>
+        </nav>
+    </header>
+
+    <main>
+ <section class="box">
+            <h2>Contact Me</h2>
+            <p>Fill out the form below to get in touch with me.</p>
+
+            <form class="contact-form">
+
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name"
+                       placeholder="Enter your name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email"
+                       placeholder="Enter your email" required>
+
+                <label for="age">Age:</label>
+                <input type="number" id="age" name="age"
+                       min="1" max="120" required>
+
+                <label for="phone">Phone Number:</label>
+                <input type="tel" id="phone" name="phone"
+                       pattern="[0-9]{10}"
+                       title="Enter a 10-digit phone number"
+                       placeholder="Enter your phone number">
+
+                <label for="interest">Favourite Hobby:</label>
+                <select id="interest" name="interest" required>
+                    <option value="">Select a hobby</option>
+                    <option value="football">Football</option>
+                    <option value="gym">Gym</option>
+                    <option value="travel">Travelling</option>
+                    <option value="music">Music</option>
+                    <option value="other">Other</option>
+                </select>
+
+                <fieldset>
+                    <legend>Would you like a reply?</legend>
+
+                    <div class="form-options">
+                        <input type="radio" id="yes"
+                               name="reply" value="yes" required>
+                        <label for="yes">Yes</label>
+
+                        <input type="radio" id="no"
+                               name="reply" value="no">
+                        <label for="no">No</label>
+                    </div>
+                </fieldset>
+
+                <label for="message">Your Message:</label>
+                <textarea id="message" name="message"
+                          rows="5" required></textarea>
+
+                <div class="form-options">
+                    <input type="checkbox" id="agree"
+                           name="agree" required>
+                    <label for="agree">I agree to be contacted.</label>
+                </div>
+
+                <button type="submit">Submit</button>
+                <button type="reset">Reset</button>
+
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p> 2026 Evangelos Poulakis</p>
+    </footer>
+</body>
+</html>
